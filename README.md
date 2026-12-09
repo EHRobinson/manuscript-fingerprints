@@ -1,0 +1,28 @@
+# Manuscript fingerprints
+
+Edward Heath Robinson. SHA-256 fingerprints of ten unpublished mathematics manuscripts, recorded 2026-12-09T18:57:10Z.
+
+Each line gives the SHA-256 of a manuscript's PDF and of its LaTeX source. The manuscripts themselves are not published here. When a manuscript is released, anyone can recompute its hash and compare it with this list; the commit date shows the manuscript existed by then.
+
+```
+9b9f7fc1667b89f22006379224c5ce8c29d4976ff4964f214fb953b58aa834c1  M01.pdf
+acaab02264f7d0daa6761ee257e21306129e34a462cc7016613c411556eb9389  M01.tex
+619f7aff3fdcfc831f1c6456dad95916525bbab4b969edd5af14ab396ac0f812  M02.pdf
+eb3bd848e6606cd366c2e7049f61a73adfe28ed369c965ee32937c8bd61a1cfe  M02.tex
+9a42a0a72ca0231ef9497821d08a04c4dfa341e0ba6324373ff4e32ef23606fe  M03.pdf
+d542f005b733414122e9b410d7ce69dc36eb64a470808d5328bebb7292efee71  M03.tex
+089e926b42ee80447b4b10ce0aebfbff416bdfdf4bbe74611d2c5b08c452d9e9  M04.pdf
+9e783c2a3f6fda3cb3170a9733359636110c042c0f9fc2d4f9d4836623e55fc6  M04.tex
+36b5d7a6bb31e03f4b8f3fed166a9b840a693d1bc9c3d3e7df5e12cde6069a42  M05.pdf
+f2506570571be863cf668431ffb63e9a236946fbd3db8e42022c0baa105ce51c  M05.tex
+ca0e15a906cad23d77b89d1cdc53f0428885244992b23a6e78f27da971361bd0  M06.pdf
+33162506b4444fd657fc2b4935ab9bbde80d49fab5bb527757154dfeb7e2b592  M06.tex
+1e05092b691791c23e17da3a67b72bcb72c470f71666baf59622139caeaba902  M07.pdf
+5d73e51c25e797231d774834e38f672fbffc2e287e62254cad0431208afd53df  M07.tex
+e8045eb8d35726a604a12345a315ad87ff4f46b179074f727bcaae82391d386f  M08.pdf
+9b40f249dfc7e7df7ce975f78a0f76d8a44fb654efa6e55eaad7ca3a01f7a51e  M08.tex
+829b3fb986227affc2aa391d55df3891e3e3afe71f3f86dd8828847f55010b46  M09.pdf
+8653445c5b73d8e5ab7615bfb0351e6ddad0d7a11a178796a597af50ac45935a  M09.tex
+937e2b29ea7c99404e745f6fe1bed256e1711eb36929118305a838d5784c292b  M10.pdf
+1e37e790ae811d359fb500b54c4f49b55363cedd0364c002211f533c26a65f79  M10.tex
+```
