@@ -1,0 +1,2 @@
+# SHA-256 fingerprints recorded 2026-12-23T0336Z (opaque labels; contents unpublished)
+8b2541df316585941c7447ce7f1b8a8caeeb8e4d642ee9517f4dca649bf96669  H261223033622-001
